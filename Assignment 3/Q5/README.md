@@ -1,6 +1,7 @@
 # Brainstorming
 ## Attempt 1
 <img width="678" height="911" alt="image" src="https://github.com/user-attachments/assets/328dcc49-4706-411f-9007-b86d6bdd0b7f" />
+
 ## Attempt 2
 <img width="664" height="907" alt="image" src="https://github.com/user-attachments/assets/389ecbb8-43a8-42b6-ab1f-bbfadac69465" />
 <img width="636" height="914" alt="image" src="https://github.com/user-attachments/assets/91da89e4-5bc0-413f-b2ff-e07cd3ee8229" />
