@@ -1,3 +1,5 @@
+# Output:
+<img width="656" height="297" alt="image" src="https://github.com/user-attachments/assets/30a46917-7a70-49ef-ad5e-8179ad93a096" />
 
 
 # Brainstorming
